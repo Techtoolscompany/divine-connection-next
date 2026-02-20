@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>DCPM Watch &amp; Experience Hub</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+            extend: {
+                colors: {
+                "primary": "#7f13ec",
+                "background-light": "#f7f6f8",
+                "background-dark": "#191022",
+                },
+                fontFamily: {
+                "display": ["Inter", "sans-serif"]
+                },
+                borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+            },
+            },
+        }
+    </script>
+<style>
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display selection:bg-primary/30">
+<div class="relative min-h-screen flex flex-col overflow-x-hidden">
+<!-- Header -->
+<header class="sticky top-0 z-50 flex items-center justify-between border-b border-white/5 bg-background-dark/80 backdrop-blur-md px-6 py-4 lg:px-12">
+<div class="flex items-center gap-4 text-white">
+<div class="size-6 text-primary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M4 42.4379C4 42.4379 14.0962 36.0744 24 41.1692C35.0664 46.8624 44 42.2078 44 42.2078L44 7.01134C44 7.01134 35.068 11.6577 24.0031 5.96913C14.0971 0.876274 4 7.27094 4 7.27094L4 42.4379Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-white text-xl font-bold leading-tight tracking-[-0.015em]">DCPM</h2>
+</div>
+<nav class="hidden md:flex flex-1 justify-center gap-10">
+<a class="text-slate-300 hover:text-white text-sm font-medium leading-normal transition-colors" href="#">Home</a>
+<a class="text-white text-sm font-medium leading-normal" href="#">Watch</a>
+<a class="text-slate-300 hover:text-white text-sm font-medium leading-normal transition-colors" href="#">Give</a>
+<a class="text-slate-300 hover:text-white text-sm font-medium leading-normal transition-colors" href="#">Connect</a>
+</nav>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-white cursor-pointer hover:text-primary transition-colors">search</span>
+<span class="material-symbols-outlined text-white cursor-pointer hover:text-primary transition-colors">account_circle</span>
+<button class="hidden sm:flex h-10 px-5 cursor-pointer items-center justify-center rounded-lg bg-primary hover:bg-primary/90 transition-all text-white text-sm font-bold leading-normal tracking-[0.015em]">
+                    Plan a Visit
+                </button>
+</div>
+</header>
+<main class="flex-1 w-full max-w-[1600px] mx-auto px-4 md:px-8 py-8 flex flex-col gap-10">
+<!-- Hero / Live Section -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-6 h-auto lg:h-[650px]">
+<!-- Video Player -->
+<div class="lg:col-span-8 flex flex-col h-full rounded-2xl overflow-hidden bg-black/40 border border-white/5 shadow-2xl relative group">
+<div class="absolute top-6 left-6 z-20 flex gap-3">
+<span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-red-600/90 text-white text-xs font-bold uppercase tracking-wider shadow-lg animate-pulse">
+<span class="size-2 rounded-full bg-white"></span>
+                            Live
+                        </span>
+<span class="inline-flex items-center px-3 py-1 rounded-full bg-black/60 backdrop-blur-sm text-white text-xs font-medium">
+<span class="material-symbols-outlined text-sm mr-1">visibility</span>
+                            2.4k Watching
+                        </span>
+</div>
+<div class="relative flex-1 bg-cover bg-center w-full h-full group" data-alt="Dark moody stage lighting in a large auditorium with purple spotlights" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAsnqXdwOqvtpc9CSCvqMJUs6HVB2ZOimIKpr-aP4SPIzbdabo5uJiHCMwExzgXsMRQ0jEBjMfIdPap2jlOt7vbGQ_BP2Fa61YPHdsjz54nIxr0WPXlQ12ZUVKTHMwlJmbTB-vOpjEWUeaKqj-M1-MvYtJ7kkWTkM5uO7lbAe45jYcQWO76_qQ3TxGSROkxhQUpETw8Hb0RqIfSUVwQr4iLZEN57zUYidJpgfokmVlkwAwnFWq8gJaZdMhC-m5R5skKn35P5ynQCA0");'>
+<div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-black/30"></div>
+<!-- Play Button Overlay -->
+<div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<button class="flex shrink-0 items-center justify-center rounded-full size-20 bg-primary/90 text-white hover:scale-110 transition-transform shadow-[0_0_30px_rgba(127,19,236,0.5)]">
+<span class="material-symbols-outlined text-[40px] pl-1" style="font-variation-settings: 'FILL' 1">play_arrow</span>
+</button>
+</div>
+<!-- Player Controls Mockup (Bottom) -->
+<div class="absolute bottom-0 left-0 right-0 p-6 flex flex-col gap-2 opacity-100 transition-opacity">
+<h1 class="text-3xl font-bold text-white drop-shadow-md tracking-tight">Sunday Service: The Power of Unwavering Faith</h1>
+<div class="flex items-center justify-between text-slate-300 text-sm mt-1">
+<p>Pastor Michael Henderson • Series: Anchor for the Soul</p>
+</div>
+<!-- Progress Bar -->
+<div class="w-full bg-white/20 h-1 mt-4 rounded-full overflow-hidden cursor-pointer">
+<div class="bg-primary w-2/3 h-full relative">
+<div class="absolute right-0 top-1/2 -translate-y-1/2 size-3 bg-white rounded-full shadow-lg scale-0 group-hover:scale-100 transition-transform"></div>
+</div>
+</div>
+<div class="flex justify-between items-center mt-2 text-white">
+<div class="flex gap-4">
+<span class="material-symbols-outlined cursor-pointer hover:text-primary">play_arrow</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-primary">volume_up</span>
+<span class="text-xs font-medium self-center">45:20 / 1:12:00</span>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined cursor-pointer hover:text-primary">closed_caption</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-primary">settings</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-primary">fullscreen</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Interactive Sidebar -->
+<div class="lg:col-span-4 flex flex-col bg-[#14101a] rounded-2xl border border-white/5 overflow-hidden h-[500px] lg:h-full">
+<!-- Tabs -->
+<div class="flex border-b border-white/10">
+<button class="flex-1 py-4 text-center text-sm font-bold text-white border-b-2 border-primary bg-white/5 transition-colors">
+                            Live Chat
+                        </button>
+<button class="flex-1 py-4 text-center text-sm font-bold text-slate-400 hover:text-white transition-colors">
+                            Prayer Requests
+                        </button>
+</div>
+<!-- Chat Area -->
+<div class="flex-1 overflow-y-auto p-4 space-y-4 hide-scrollbar flex flex-col">
+<!-- System Message -->
+<div class="p-3 rounded-lg bg-primary/10 border border-primary/20 text-xs text-slate-300">
+                            Welcome to the live stream! Let us know where you are watching from. 🙏
+                        </div>
+<!-- User Messages -->
+<div class="flex gap-3">
+<div class="size-8 rounded-full bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center text-white text-xs font-bold">SJ</div>
+<div>
+<div class="flex items-baseline gap-2">
+<span class="text-sm font-bold text-slate-200">Sarah Jenkins</span>
+<span class="text-[10px] text-slate-500">10:42 AM</span>
+</div>
+<p class="text-sm text-slate-300">Greetings from London! Excited for the word today.</p>
+</div>
+</div>
+<div class="flex gap-3">
+<div class="size-8 rounded-full bg-gradient-to-br from-orange-500 to-red-600 flex items-center justify-center text-white text-xs font-bold">MT</div>
+<div>
+<div class="flex items-baseline gap-2">
+<span class="text-sm font-bold text-slate-200">Mike Thompson</span>
+<span class="text-[10px] text-slate-500">10:43 AM</span>
+</div>
+<p class="text-sm text-slate-300">Amen! The worship was powerful.</p>
+</div>
+</div>
+<div class="flex gap-3">
+<div class="size-8 rounded-full bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center text-white text-xs font-bold">DL</div>
+<div>
+<div class="flex items-baseline gap-2">
+<span class="text-sm font-bold text-slate-200">David Lee</span>
+<span class="text-[10px] text-slate-500">10:44 AM</span>
+</div>
+<p class="text-sm text-slate-300">Watching from Seoul. Hallelujah!</p>
+</div>
+</div>
+<div class="flex gap-3 opacity-50">
+<div class="size-8 rounded-full bg-slate-700 flex items-center justify-center text-white text-xs font-bold">...</div>
+<div class="text-xs text-slate-500 italic self-center">Several people are typing...</div>
+</div>
+</div>
+<!-- Input Area -->
+<div class="p-4 border-t border-white/10 bg-[#0f0c13]">
+<div class="relative">
+<input class="w-full bg-[#2a2435] text-white text-sm rounded-lg pl-4 pr-10 py-3 border-none focus:ring-2 focus:ring-primary placeholder-slate-500" placeholder="Say something..." type="text"/>
+<button class="absolute right-2 top-1/2 -translate-y-1/2 text-primary hover:text-white transition-colors">
+<span class="material-symbols-outlined">send</span>
+</button>
+</div>
+<div class="flex justify-between items-center mt-3">
+<div class="flex gap-2 text-slate-400">
+<span class="material-symbols-outlined text-[20px] cursor-pointer hover:text-white">favorite</span>
+<span class="material-symbols-outlined text-[20px] cursor-pointer hover:text-white">sentiment_satisfied</span>
+</div>
+<button class="text-xs text-primary font-bold hover:underline">Community Guidelines</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Filter Bar -->
+<section class="flex flex-wrap items-center justify-between gap-4 py-2 sticky top-20 z-40 bg-background-dark/95 backdrop-blur border-b border-white/5 pb-4">
+<div class="flex gap-6 overflow-x-auto hide-scrollbar">
+<button class="text-white font-bold border-b-2 border-primary pb-1 whitespace-nowrap">Latest</button>
+<button class="text-slate-400 font-medium hover:text-white transition-colors pb-1 whitespace-nowrap">Popular</button>
+<button class="text-slate-400 font-medium hover:text-white transition-colors pb-1 whitespace-nowrap">Series</button>
+<button class="text-slate-400 font-medium hover:text-white transition-colors pb-1 whitespace-nowrap">Speakers</button>
+<button class="text-slate-400 font-medium hover:text-white transition-colors pb-1 whitespace-nowrap">Topics</button>
+</div>
+<div class="flex items-center gap-2 text-sm text-slate-400 bg-white/5 px-3 py-1.5 rounded-full border border-white/5">
+<span class="material-symbols-outlined text-lg">filter_list</span>
+<span>Filter</span>
+</div>
+</section>
+<!-- Bento Grid Content -->
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 auto-rows-[300px]">
+<!-- Large Featured Card (Spans 2 cols, 2 rows on large) -->
+<div class="col-span-1 md:col-span-2 lg:col-span-2 row-span-1 md:row-span-2 relative group rounded-2xl overflow-hidden cursor-pointer">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Silhouette of a person standing on a rock looking at a vast starry sky" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAS4VX9oSebIWDEvuiJRkOIrQILdAKILgMfEjsxF3907eVbpMtpp3aTEQQgsEgLzfsY2xMNlt3mMWrPXwyJew2gwE3xxEpAEd7bXn5mAKfbyFQfEYKdTLQX1FfpYsHh4et63zX54y8ZyKE3OCd_i5ulsuzSEp2MBzGJHGMLwS_XbzfIf_3q5ypaus3bIhvz8ol39RhhgGO0utMMwQTlXifBOwpGJeVLaGtkY4Q-ZtnHR0LZ-3eIKCnttcyXa4whk8AZjn885zf-SLQ");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent opacity-90"></div>
+<div class="absolute inset-0 p-8 flex flex-col justify-end">
+<span class="text-primary font-bold tracking-wider text-xs uppercase mb-2">New Series</span>
+<h3 class="text-3xl md:text-4xl font-bold text-white mb-2 leading-tight">Walking on Water</h3>
+<p class="text-slate-300 line-clamp-2 mb-6 max-w-lg">Discover the profound peace that comes when you step out of the boat and trust in the unknown.</p>
+<div class="flex items-center gap-4">
+<button class="flex items-center gap-2 bg-white text-black px-5 py-2.5 rounded-lg font-bold hover:bg-slate-200 transition-colors">
+<span class="material-symbols-outlined text-xl">play_arrow</span>
+                                Watch Series
+                            </button>
+<button class="flex items-center gap-2 bg-white/10 backdrop-blur-md text-white px-5 py-2.5 rounded-lg font-bold hover:bg-white/20 transition-colors border border-white/10">
+<span class="material-symbols-outlined text-xl">add</span>
+                                My List
+                            </button>
+</div>
+</div>
+</div>
+<!-- Medium Card 1 -->
+<div class="col-span-1 md:col-span-1 lg:col-span-1 row-span-1 relative group rounded-2xl overflow-hidden cursor-pointer border border-white/5">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="Close up of a group of friends talking and laughing in dim lighting" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDRF97VzVSi6WPwx-EYsPE8aJ76X5TTsV35Ok-Xg9brSMaTIGsXITkpL_f4oauqnai-wT2POIkXtxUIoMG9n2TDZ5LWt5Atf7IhCNVjXGgTBFujSnsX3uH2AC7RYRu69CIEQrf_fmtC-7LvP_vQ9sHI2tD_fE_ab88QXu49r_kdHMJpY_Z0jWg_nPq8TGqTJKy45ndcjGvHrUMblflxsTxHCd3-nPT1Yb7sspPPzkLlatZtzBoUVqO-tEPBtshBsBnENk_2fS25Q5M");'></div>
+<div class="absolute inset-0 bg-black/50 group-hover:bg-black/30 transition-colors"></div>
+<div class="absolute bottom-0 left-0 right-0 p-5 bg-gradient-to-t from-black to-transparent">
+<span class="text-xs font-medium text-slate-300 mb-1 block">52m • Youth Service</span>
+<h4 class="text-lg font-bold text-white leading-snug group-hover:text-primary transition-colors">Finding Peace in Chaos</h4>
+<div class="mt-3 flex items-center justify-between opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="text-xs text-white">Pastor John Doe</span>
+<span class="material-symbols-outlined text-white bg-primary rounded-full p-1 text-sm">play_arrow</span>
+</div>
+</div>
+</div>
+<!-- Medium Card 2 -->
+<div class="col-span-1 md:col-span-1 lg:col-span-1 row-span-1 relative group rounded-2xl overflow-hidden cursor-pointer border border-white/5">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="Woman speaking at a conference with microphone" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBCeds8SOFowz1Xzwi7WZ1K7KGyTjCiDfPYG-wDiriHnrODyeXXjRSYjmKDY-nXNIQKqRD_BRgfXkt6M88oNuCMejE7ldS-UrWW1DXBznMT8-HDr0vtPEt0D_0HvnSuwcbE3wuDH8-gplhvFHRw-SHEidRNZuhEjwHXe0IqnflAfX5g7jaIa6MiM8QpaFQSL__ZxttX-WQEAuK5e_xeU8ocb0V3oYCKRly2SWPf6RC1Q_ppwwpkY_auVbm0fREkU4z_3zPFB1958gY");'></div>
+<div class="absolute inset-0 bg-black/50 group-hover:bg-black/30 transition-colors"></div>
+<div class="absolute bottom-0 left-0 right-0 p-5 bg-gradient-to-t from-black to-transparent">
+<span class="text-xs font-medium text-slate-300 mb-1 block">1h 15m • Special Guest</span>
+<h4 class="text-lg font-bold text-white leading-snug group-hover:text-primary transition-colors">The Art of Listening</h4>
+<div class="mt-3 flex items-center justify-between opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="text-xs text-white">Dr. Jane Smith</span>
+<span class="material-symbols-outlined text-white bg-primary rounded-full p-1 text-sm">play_arrow</span>
+</div>
+</div>
+</div>
+<!-- Tall Highlight Card -->
+<div class="col-span-1 md:col-span-1 lg:col-span-1 row-span-1 relative group rounded-2xl overflow-hidden cursor-pointer border border-white/5">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="Concert crowd raising hands with stage lights in background" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAxiHhMathDPJiIhio-cYMYOToTf_GO1wuRv4WQW4VdyZv9awaJuQAwcRMvqbTfaRJtcuxtxl9qmVn12vv4mFLVuEq5wX5w-7TIDhnhXpwW6VzHXmV843iBffqpLUgVXMUkkVnJEKseYR8ZNHkDv_6ye2N9LmURz7r9MuzJDPcSLOA7wjbSJLmoshYxYVUfy0zNIgIe_bI2InTfQ0179Wv15Dj0oxMbXTnWnaQA1gN-QE917uacgaHaBF8jvdsRNSdwqfS41qS920U");'></div>
+<div class="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-primary/90 opacity-80 group-hover:opacity-100 transition-opacity"></div>
+<div class="absolute top-4 right-4 bg-black/60 backdrop-blur px-2 py-1 rounded text-[10px] font-bold text-white uppercase tracking-wide">
+                        Short
+                    </div>
+<div class="absolute bottom-0 left-0 right-0 p-5">
+<h4 class="text-xl font-bold text-white leading-snug mb-1">Worship Highlight: Oceans</h4>
+<p class="text-xs text-slate-200 mb-2">Live from Sunday Night</p>
+<div class="w-full h-1 bg-white/30 rounded-full overflow-hidden">
+<div class="w-1/2 h-full bg-white"></div>
+</div>
+</div>
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<span class="material-symbols-outlined text-white text-5xl opacity-0 group-hover:opacity-100 transition-all transform scale-50 group-hover:scale-100">play_circle</span>
+</div>
+</div>
+<!-- Text-Only Card (Quote/Promo) -->
+<div class="col-span-1 md:col-span-1 lg:col-span-1 row-span-1 relative group rounded-2xl overflow-hidden cursor-pointer bg-gradient-to-br from-primary to-[#5a0ca8] border border-white/10 flex flex-col justify-center p-6 text-center">
+<span class="material-symbols-outlined text-4xl text-white/50 mb-4 mx-auto">format_quote</span>
+<h3 class="text-xl font-bold text-white italic leading-relaxed">"Faith isn't about knowing what the future holds, but knowing who holds the future."</h3>
+<p class="text-white/70 text-sm mt-4 font-medium">- Pastor Michael</p>
+<div class="mt-6 flex justify-center">
+<span class="text-xs font-bold uppercase tracking-widest text-white border border-white/30 px-3 py-1 rounded hover:bg-white hover:text-primary transition-colors">Share Quote</span>
+</div>
+</div>
+<!-- Another Medium Card -->
+<div class="col-span-1 md:col-span-1 lg:col-span-1 row-span-1 relative group rounded-2xl overflow-hidden cursor-pointer border border-white/5">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="People holding hands in a circle praying" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC4cAWSIKnI_hF-fCMEJYQsGq7ReCdN9RFE2GZ3izPkttRdiWPA1VQaq4AHzG4U7E6NK2hjyL8Llh4LjaV9F0LwMpPGH6mTWbKWJCt3lBJMTfbq-GKBg057XWge1bjixHAh4wBuYNZMmwu-1ge-MRhDbUAmXyKGpOkjhbfmuhP1Dh49pti2fG52DAFHjlLA8Bu-1HfCEifiOJnngyeR9L6bHutgV-vtBZGU44Q_Nf5nk8BEinYIzQJaKICuowW3e4SG2eDWE4rUxDg");'></div>
+<div class="absolute inset-0 bg-black/50 group-hover:bg-black/30 transition-colors"></div>
+<div class="absolute bottom-0 left-0 right-0 p-5 bg-gradient-to-t from-black to-transparent">
+<span class="text-xs font-medium text-slate-300 mb-1 block">45m • Prayer Night</span>
+<h4 class="text-lg font-bold text-white leading-snug group-hover:text-primary transition-colors">Interceding for the City</h4>
+<div class="mt-3 flex items-center justify-between opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="text-xs text-white">Prayer Team</span>
+<span class="material-symbols-outlined text-white bg-primary rounded-full p-1 text-sm">play_arrow</span>
+</div>
+</div>
+</div>
+<!-- Upcoming Event Card -->
+<div class="col-span-1 md:col-span-1 lg:col-span-1 row-span-1 relative group rounded-2xl overflow-hidden cursor-pointer bg-[#1e1826] border border-white/5 p-6 flex flex-col">
+<div class="flex justify-between items-start mb-4">
+<div class="bg-primary/20 text-primary px-3 py-1 rounded text-xs font-bold uppercase">Upcoming</div>
+<span class="material-symbols-outlined text-slate-500">calendar_month</span>
+</div>
+<h3 class="text-xl font-bold text-white mb-2">Leadership Summit 2024</h3>
+<p class="text-slate-400 text-sm mb-auto">Join us for a 2-day conference focused on equipping the next generation of leaders.</p>
+<div class="mt-4 pt-4 border-t border-white/5">
+<div class="flex items-center gap-2 text-slate-300 text-sm mb-1">
+<span class="material-symbols-outlined text-base">schedule</span>
+<span>Oct 15 - 16, 9:00 AM</span>
+</div>
+<button class="w-full mt-3 py-2 rounded bg-white/5 hover:bg-white/10 text-white text-sm font-bold transition-colors">Register Now</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="border-t border-white/5 bg-[#120e16] mt-12 py-12">
+<div class="max-w-[1600px] mx-auto px-4 md:px-8 flex flex-col md:flex-row justify-between gap-10">
+<div class="flex flex-col gap-4 max-w-sm">
+<div class="flex items-center gap-2 text-white">
+<div class="size-5 text-primary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M4 42.4379C4 42.4379 14.0962 36.0744 24 41.1692C35.0664 46.8624 44 42.2078 44 42.2078L44 7.01134C44 7.01134 35.068 11.6577 24.0031 5.96913C14.0971 0.876274 4 7.27094 4 7.27094L4 42.4379Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-lg font-bold">DCPM</h2>
+</div>
+<p class="text-slate-400 text-sm leading-relaxed">Divine Connection Praise Ministry is dedicated to building a community of faith, hope, and love. Join us live or watch our archives.</p>
+<div class="flex gap-4 mt-2">
+<a class="text-slate-500 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">public</span></a>
+<a class="text-slate-500 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">alternate_email</span></a>
+<a class="text-slate-500 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">rss_feed</span></a>
+</div>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-8 md:gap-16">
+<div class="flex flex-col gap-3">
+<h4 class="text-white font-bold text-sm">Watch</h4>
+<a class="text-slate-400 hover:text-primary text-sm transition-colors" href="#">Live Stream</a>
+<a class="text-slate-400 hover:text-primary text-sm transition-colors" href="#">Sermon Archive</a>
+<a class="text-slate-400 hover:text-primary text-sm transition-colors" href="#">Series</a>
+<a class="text-slate-400 hover:text-primary text-sm transition-colors" href="#">Kids</a>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="text-white font-bold text-sm">Connect</h4>
+<a class="text-slate-400 hover:text-primary text-sm transition-colors" href="#">About Us</a>
+<a class="text-slate-400 hover:text-primary text-sm transition-colors" href="#">Events</a>
+<a class="text-slate-400 hover:text-primary text-sm transition-colors" href="#">Small Groups</a>
+<a class="text-slate-400 hover:text-primary text-sm transition-colors" href="#">Contact</a>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="text-white font-bold text-sm">Service Times</h4>
+<p class="text-slate-400 text-sm">Sundays: 9:00 AM &amp; 11:00 AM</p>
+<p class="text-slate-400 text-sm">Wednesdays: 7:00 PM</p>
+</div>
+</div>
+</div>
+<div class="max-w-[1600px] mx-auto px-4 md:px-8 mt-12 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-slate-600 text-xs">© 2024 Divine Connection Praise Ministry. All rights reserved.</p>
+<div class="flex gap-6">
+<a class="text-slate-600 hover:text-slate-400 text-xs transition-colors" href="#">Privacy Policy</a>
+<a class="text-slate-600 hover:text-slate-400 text-xs transition-colors" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+</div>
+</body></html>

@@ -1,26 +1,133 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@theme {
+  --color-primary: #7f13ec;
+  --color-primary-dark: #5e0eb0;
+  --color-gold: #D4AF37;
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  /* Awwwards Light Theme Basics */
+  --color-background: #ffffff;
+  --color-background-alt: #fafafa;
+  --color-surface: #f3f4f6;
+  --color-foreground: #0f172a;
+  /* Deep Slate for text */
+  --color-foreground-muted: #475569;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --font-display: var(--font-inter), sans-serif;
+  --font-serif: var(--font-playfair), serif;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-display);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ==========================================
+   AWWWARDS PREMIUM UTILITIES
+   ========================================== */
+
+/* Subtly beautiful shadows */
+@utility shadow-premium {
+  box-shadow: 0 10px 40px -10px rgba(0, 0, 0, 0.08);
+}
+
+@utility shadow-premium-hover {
+  box-shadow: 0 20px 50px -10px rgba(0, 0, 0, 0.12);
+}
+
+/* Light Glassmorphism */
+@utility glass-panel-light {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+/* Typography Enhancements */
+@utility heading-editorial {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+}
+
+@utility quote-editorial {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  line-height: 1.4;
+}
+
+/* Buttons */
+@utility btn-primary {
+  background: var(--color-foreground);
+  color: var(--color-background);
+  transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px -10px rgba(15, 23, 42, 0.4);
+    background: var(--color-primary);
+  }
+}
+
+/* Animation Delays */
+@utility delay-100 {
+  animation-delay: 0.1s;
+}
+
+@utility delay-200 {
+  animation-delay: 0.2s;
+}
+
+@utility delay-300 {
+  animation-delay: 0.3s;
+}
+
+@utility delay-400 {
+  animation-delay: 0.4s;
+}
+
+@utility delay-500 {
+  animation-delay: 0.5s;
+}
+
+/* Image Hover Zoom Utility */
+@utility image-zoom-wrapper {
+  overflow: hidden;
+  position: relative;
+
+  & img,
+  & .bg-image {
+    transition: transform 1.2s cubic-bezier(0.25, 1, 0.5, 1);
+  }
+
+  &:hover img,
+  &:hover .bg-image {
+    transform: scale(1.05);
+  }
+}
+
+/* ==========================================
+   SMOOTH SCROLLING & ACCESSIBILITY
+   ========================================== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
